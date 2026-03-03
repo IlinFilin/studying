@@ -1,0 +1,23 @@
+COPY CON students_list.txt
+Гавриш
+Сон
+Атакишиев
+Негров
+Насралвсундук
+Попка^Z
+
+SORT students_list.txt 
+
+DIR /?> instruction.txt
+COPY /?>> instruction.txt
+XCOPY /?>> instruction.txt
+
+DIR C:\Windows /A:-D /AS /O:S > table.1.txt
+DIR C:\Windows /AH /O:D > table.2.txt
+DIR C:\Windows /A:D /A:R /O:N > table.3.txt
+DIR C:\Windows\*.bmp /A:R /O:S > table.4.txt
+DIR C:\Windows\*.jpg /S /O:N > table.5.txt
+
+xcopy C:\Windows\*.png C:\Wingrafika\ /S /I
+
+xcopy C:\Windows\*.exe C:\WinEx\ /S /I
